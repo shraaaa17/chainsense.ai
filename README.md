@@ -2,7 +2,6 @@ ChainSense AI
 
 ### Autonomous Supply Chain Decision Intelligence using Gemini 3
 
----
 
 ## 🚀 Overview
 
@@ -11,8 +10,6 @@ ChainSense AI
 Rather than acting as a static dashboard or chatbot, ChainSense AI combines **multi-objective optimization**, **simulation**, and **Gemini 3–powered reasoning** to generate explainable, disruption-aware strategies in complex logistics environments.
 
 This project was developed as part of the **Google DeepMind Gemini 3 Hackathon**, aligned with the vision of the *Action Era*—where AI systems reason, plan, and explain decisions across long-horizon tasks.
-
----
 
 ## 🎯 Problem Statement
 
@@ -27,7 +24,6 @@ Traditional systems rely on static rules or single-objective optimization, makin
 
 **ChainSense AI** addresses this gap by enabling **multi-objective, disruption-aware decision-making** with transparent AI explanations.
 
----
 
 ## 🧠 Solution Approach
 
@@ -48,8 +44,6 @@ The system integrates four core layers:
 > ⚠️ Note: Gemini 3 does **not** perform mathematical optimization.
 > It acts as an autonomous reasoning and explanation engine on top of computed results.
 
----
-
 ## 📐 Mathematical Model
 
 The supply chain decision problem is formulated as a weighted multi-objective optimization:
@@ -68,7 +62,6 @@ Where:
 
 This formulation captures real-world trade-offs inherent in supply chain planning.
 
----
 
 ## 🔁 Pre-Built Demo Scenarios
 
@@ -158,8 +151,6 @@ These metrics allow objective comparison across scenarios.
   └─ technical_report.pdf
 ```
 
----
-
 ## 🧭 Future Work
 
 * Real-time data integration (IoT, logistics APIs)
@@ -167,15 +158,6 @@ These metrics allow objective comparison across scenarios.
 * Live decision loops with feedback
 * Industry-scale deployment
 
----
 
-## 📌 Hackathon Alignment
-
-This project directly aligns with Gemini 3 Hackathon goals by:
-
-* Moving beyond prompt-based interfaces
-* Demonstrating autonomous reasoning
-* Combining optimization with AI intelligence
-* Providing explainable, real-world impact
 
 
